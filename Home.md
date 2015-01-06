@@ -10,3 +10,4 @@ The library of the HvA is spread over six locations throughout Amsterdam. Each l
 The visualization shall have a high story telling value which will captivate the viewer. The processes involved in the daily routine of a  library shall be made clear by using different types of visualization forms. The viewer shall be able to identify trends and processes by examining the visualizations closely. 
 
 ## 4. Sketch
+-	Overview of the titles per each location
