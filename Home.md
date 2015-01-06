@@ -31,6 +31,8 @@ _Figure 4. Example. Source: http://www.visualcinnamon.com/2014/12/using-data-sto
 
 The circulation of books between students and locations shall look like the chord diagram in Figure 4. On the left side, the students are categorized according to their teaching domain. On the right side, the locations of the library are set. The chords indicate the amount of returns and loans between a certain student-group and location. A slide bar shall provide the opportunity to shift the time frame up to 2/4 years in the past. 
 
+The features will be constructed using d3, javascript, html and css. 
+
 ## 5. Data
 
 The data sets that are needed are: A dataset containing all book titles corresponding to their location, a dataset containing all students ID’s and their corresponding teaching domain and a dataset containing the circulation history (returns, late returns, loans, renewals) of all students in a time period between now and 2/4 years in the past. The Aleph Report Center (ARC), part of the library software, is the source from which the data will be collected. The data sets format varies between text files and excel files.    
