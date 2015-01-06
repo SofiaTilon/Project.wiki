@@ -11,4 +11,3 @@ The visualization shall have a high story telling value which will captivate the
 
 ## 4. Sketch
 -	Overview of the titles per each location
-![Figure 1. Example. Source: https://live.zoomdata.com/zoomdata/visualization?__target=embedded&key=52265abb6abdbcaa8c217789#51db7ad4e4b04caf9ab346db-51db7ad4e4b04caf9ab346d5](Project/Images/Example1.png)
