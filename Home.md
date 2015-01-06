@@ -11,3 +11,4 @@ The visualization shall have a high story telling value which will captivate the
 
 ## 4. Sketch
 -	Overview of the titles per each location
+![](Project/Images/Example1.png)
