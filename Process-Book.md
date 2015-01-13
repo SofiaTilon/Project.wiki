@@ -1,7 +1,7 @@
 ## 12/01
 * Started working on making the preliminary tables interactive
 * Got sidetracked, worked on datamanagement:
-  -putting each book and its information in seperate .json file.
+  - Putting each book and its information in seperate .json file.
 
 ## 13/01
 * Finished with the datamanagement
