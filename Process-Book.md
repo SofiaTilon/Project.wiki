@@ -8,3 +8,7 @@
 * Starting to reshape the design plan:
     - Pie Chart and tables are becoming side issues. 
     - Tree diagram seems more attainable. Will start to work on that.
+
+## 14/01
+* Worked all day at parttime job, collected last pieces of data.
+* Figured out the correct dataformat needed for a data treemap. Started putting the data-pieces together.
