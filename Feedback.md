@@ -4,14 +4,14 @@ Reviewer: George
 ### Documentation
 names: level 3 "Ok"
 
-headers: level 2 "Ok, distinguish between sections"
+headers: level 2 "Ok, try to distinguish between sections"
 
 comments: level 3 "Ok, sometimes redundant"
 
 ### Presentation
 layout: level 1 "Old code present"
 
-formatting: level 3 "correct indentation, could format d3 lines different so that they appear on the same line"
+formatting: level 3 "correct indentation, could format d3 code different so that they appear on the same line"
 
 ### Algorithms
 flow: level 3 "Ok"
