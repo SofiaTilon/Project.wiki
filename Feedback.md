@@ -3,7 +3,9 @@ Reviewer: George
 
 ### Documentation
 names: level 3 "Ok"
+
 headers: level 2 "Ok, distinguish between sections"
+
 comments: level 3 "Ok, sometimes redundant"
 
 ### Presentation
