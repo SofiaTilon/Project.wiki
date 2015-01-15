@@ -12,3 +12,10 @@
 ## 14/01
 * Worked all day at parttime job, collected last pieces of data.
 * Figured out the correct dataformat needed for a data treemap. Started putting the data-pieces together.
+
+## 15/01
+* Created a (preliminary) tree diagram with manually chosen data that begins to show the outlines of the final visualization.
+    - vertical tree map
+    - table
+    - graph that shows circulation histories of individual books
+
