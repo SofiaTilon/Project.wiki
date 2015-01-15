@@ -16,7 +16,7 @@ formatting: level 3 "correct indentation, could format d3 code different so that
 ### Algorithms
 flow: level 3 "Ok"
 
-expressions: level 3 "variable names seem logical"
+expressions: level 3 "sometimes vague but still logical"
 
 ### Structure
 decomposition: level 2 "Some code is repeated" [Received clear suggestions to fix that]
