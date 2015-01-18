@@ -45,11 +45,11 @@ The data sets that are needed are: A dataset containing all book titles correspo
 The Minimum Valuable Product (MVP) should contain the following:
 -	An overview of the titles per each teaching domain and each location of the past year by creating a treemap.  
 -	An option to see when, where and how many times a book has been loaned in the year 2014.
-+ This is done by displaying the line graph when clicking on a booktitle. 
+          This is done by displaying the line graph when clicking on a booktitle. 
 
 
 Extra’s:
-- If there is time left, there should be made an additional map with the contours of Amsterdam containing the 7 locations that a book might be. Each location should light up when the user hovers over parts of the linegraph that correspond to that location.  
+- If there is time left, there should be made an additional map with the contours of Amsterdam containing the 7 locations where a book might be. Each location should light up when the user hovers over parts of the linegraph that correspond to that location.  
 
 ## 7. Technical Aspects
 
