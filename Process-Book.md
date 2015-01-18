@@ -19,3 +19,6 @@
     - table
     - graph that shows circulation histories of individual books
 
+## 18/01
+* Refined line graph
+* Updated design document
