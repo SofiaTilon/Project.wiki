@@ -22,3 +22,21 @@
 ## 18/01
 * Refined line graph
 * Updated design document
+
+## 19/01
+* working collapsable tree map 
+* almost working line segments
+
+## 21/01
+* Improved web layout
+
+## 22/01 
+* working line segments
+* working interactivity
+* code review
+
+## 23/01 
+* start with extra feature: additional map.
+* start with implementing rest of data.
+
+
