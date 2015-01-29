@@ -39,4 +39,12 @@
 * start with extra feature: additional map.
 * start with implementing rest of data.
 
+## 29/01
+* Final random circulation histories genarator created
+* Final interactvity finished
+
+Yet to do: implement random calling of circulation history files
+Maybe: instead of a vertical, create a round tree diagram
+
+
 
