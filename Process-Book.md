@@ -11,7 +11,7 @@ The visualization shall have a high story telling value which will captivate the
 
 ## 4. Sketch
 - Data
-![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch4.JPG)
+![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch4.JPG)
 Figure 1. File format (JSON) used for generating the treemap
 
 ![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch5.JPG)
