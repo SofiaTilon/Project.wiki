@@ -14,16 +14,16 @@ The visualization shall have a high story telling value which will captivate the
 ![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch4.JPG)
 Figure 1. File format (JSON) used for generating the treemap
 
-![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch5.JPG)
+![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch5.JPG)
 Figure 2. File format (JSON) used for generating the line graph and table
 
 -	Treemap
-![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch1.JPG)
+![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch1.JPG)
 _Figure 3. Preliminary treemap.
 
 Figure 3 is a screenshot from the preliminary visualisation. It has been made from manually selected data. The treegraph is going to be collapsible so that the user can navigate to the desired level without being disturbed by other data. The treegraph is also going to scaleable by usig the amount of books as scaling value. This will allow the user to see how big a branch is relative to its parent and not to its grandparent. The last level (the third level in figure 3) shall show the book titles. The user will be able to click on a book title which will display a previously hidden line graph (Figure 2) and table (Figure 3). 
 
-![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch2.JPG)
+![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch2.JPG)
 _Figure 4. Preliminary Line graph
 
 The line graph indicates at which location a book was at a certain time. The y-axis displays the location (now numbered from 1 to 7. The value 7 indicates for example that a student has the book in its posession. When the line graph is horizontal, the book was at that particular location for the amount of time indicated by the length of the horizontal part.  
@@ -31,7 +31,7 @@ The line graph indicates at which location a book was at a certain time. The y-a
 The intention is to color the linegraph to their corresponding location. 
 The user shall also be able to hover over the datapoints after which a pop-up screen shall appear which contains information about the action taken at that particular point. At that point the information in the graph and in the table shall contain identical information which will make the table redundant. 
 
-![](https://github.com/Pepeisadog/Project/blob/master/Images/sketch3.JPG)
+![](https://github.com/Pepeisadog/Project/blob/master/DOC/Images/sketch3.JPG)
 _Figure 5. Preliminary table
 
 The features will be constructed using d3, javascript, html and css. 
